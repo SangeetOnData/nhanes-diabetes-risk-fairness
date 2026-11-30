@@ -1,0 +1,20 @@
+# Local data and generated datasets
+data/
+*.csv
+*.xpt
+*.zip
+*.sas7bdat
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
